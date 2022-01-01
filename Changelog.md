@@ -8,8 +8,24 @@ Here is the complete **changelog** grouped by each major project.
 ```
 **********************************************************
 Tritanium Bulletin Board 1.5+ - Changelog (German version)
-Last changed: 2020-12-31 (Version 1.7)
+Last changed: 2021-12-31 (Version 1.8.0)
 **********************************************************
+
+31.12.2021: Version 1.8.0 (offiziell)
+	- Umzug zu GitHub: https://github.com/Tritanium-Scripts/tbb
+	- Warnung bei Moderatorenanzeige ab PHP 7.2 behoben
+	- Benachrichtigung per E-Mail über neue PNs erfolgt nur es keine anderen ungelesenen PNs gibt
+	- [flash]-BBCode entfernt
+	- Boterkennung verbessert
+	- PHP 8 Kompatibilität; die Mindestversion ist nun PHP 5.3
+	- Smarty auf Version 3.1.40 aktualisiert
+	- Automatisches Einloggen aktualisiert auch "Zuletzt hier am"
+	- Neue Konfigurationswerte!
+	- Profile nur für Mitglieder anzeigbar
+	- Dokumentation aktualisiert
+	- Suche nach neuen Forumversionen umgestellt auf github.com
+	- Neue Kalenderansicht für planbare Ereignisse und Jubiläen von Mitgliedern
+	- ICQ-UIN-Link aktualisiert
 
 31.12.2020: Version 1.7 (offiziell)
 	- Datenstrukturfehler bei Neuberechnung der Zähler behoben
@@ -297,7 +313,7 @@ Last changed: 2020-12-31 (Version 1.7)
 	- Verbesserte Locking-Technik verhindert die Vergabe von gleichen IDs bei neuen Benutzern, Themen und Umfragen und falschen Mitgliederzahlen im Falle von DDoS-ähnlichen Attacken
 
 Written by Chrissyx
-(c) 2010–2020 Tritanium Scripts
+(c) 2010–2021 Tritanium Scripts
 http://www.tritanium-scripts.com/
 ```
 
