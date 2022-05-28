@@ -22,6 +22,7 @@ Brief feature overview for each TBB grouped by each major project.
 * Übersicht heutiger Beiträge und "Schnell antworten" in der Themenansicht
 * RSS Feed der neuesten Beiträge
 * Clickjacking-Schutz
+* Kalenderansicht
 * ...
 
 ## Tritanium Bulletin Board 2
