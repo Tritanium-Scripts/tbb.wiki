@@ -8,8 +8,17 @@ Here is the complete **changelog** grouped by each major project.
 ```
 **********************************************************
 Tritanium Bulletin Board 1.5+ - Changelog (German version)
-Last changed: 2021-12-31 (Version 1.8.0)
+Last changed: 2023-12-10 (Version 1.8.1)
 **********************************************************
+
+10.12.2023: Version 1.8.1 (offiziell)
+	- Mögliche Enkodierungsprobleme der Monatsnamen im Kalender behoben
+	- Fehlende PHP 8 Kompatibilität bei "Alle Foren als gelesen markieren"
+	- Smarty auf Version 3.1.48 aktualisiert
+	- Fehlende PHP 8 Kompatibilität bei neue Umfrage erstellen
+	- Beitragslink nach Editieren des ersten Beitrags eines Themas korrigiert
+	- RSS-Feed mit gelöschten Beiträgen korrigiert
+	- Dokumentation aktualisiert
 
 31.12.2021: Version 1.8.0 (offiziell)
 	- Umzug zu GitHub: https://github.com/Tritanium-Scripts/tbb
@@ -313,7 +322,7 @@ Last changed: 2021-12-31 (Version 1.8.0)
 	- Verbesserte Locking-Technik verhindert die Vergabe von gleichen IDs bei neuen Benutzern, Themen und Umfragen und falschen Mitgliederzahlen im Falle von DDoS-ähnlichen Attacken
 
 Written by Chrissyx
-(c) 2010–2021 Tritanium Scripts
+(c) 2010–2023 Tritanium Scripts
 http://www.tritanium-scripts.com/
 ```
 
