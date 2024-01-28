@@ -1,2 +1,2 @@
-© 2001–2021 Tritanium Scripts  
+© 2001–2024 Tritanium Scripts  
 http://www.tritanium-scripts.com/
