@@ -3,6 +3,7 @@ Find each existing version ordered by date and grouped by major project below. I
 ## Tritanium Bulletin Board 1.5+
 | Date       | Version |
 | ---------- | ------- |
+| 2024-03-17 | 1.10.0  |
 | 2023-12-10 | 1.8.1   |
 | 2021-12-31 | 1.8.0   |
 | 2020-12-31 | 1.7     |
