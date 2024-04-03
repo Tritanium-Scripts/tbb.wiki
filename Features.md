@@ -2,7 +2,7 @@ Brief feature overview for each TBB grouped by each major project.
 
 ## Tritanium Bulletin Board 1.5+
 * Es wird <u>keine Datenbank</u> benötigt
-* Beliebig viele Kategorien und Foren mit Beschreibung und (Super-)Moderatoren
+* Beliebig viele Kategorien und Foren mit Beschreibung, Themenpräfixen und (Super-)Moderatoren
 * Bearbeiten, Löschen, Verschieben, Öffnen, Schließen, An- & Lospinnen von Themen und Umfragen
 * Wenige Klicks zum Löschen und Bearbeiten von einzelnen Beiträgen
 * Rechtesystem für Gäste, Mitglieder und Benutzergruppen
@@ -13,16 +13,17 @@ Brief feature overview for each TBB grouped by each major project.
 * Beliebige Benutzerränge, zugewiesen je nach Anzahl der jeweiligen Beiträge
 * Privates Nachrichtensystem
 * Beliebig viele eigene Smileys mit Synonymen und Beitragsgrafiken
-* Wesentlich mehr BBCode inkl. Liste, Spoiler, erst-antworten-dann-Text, Farbe, Größe, Flash und Datei hochladen
+* Wesentlich mehr BBCode inkl. Liste, Spoiler, erst-antworten-dann-Text, Farbe, Größe, iFrame und Datei hochladen
 * Formatierung von Beiträgen, PNs und Forumnews mit BBCode (inkl. Datei hochladen), Smileys und optional XHTML
 * Umfangreiche Suchfunktion mit vielen Optionen
 * Newsletterfunktion für PN oder E-Mail mit optionaler Archivierung
-* Zensieren von Wörten und Sperren von IP-Adressen
+* Zensieren von Wörten und Sperren von IP- und E-Mail-Adressen
 * Diverse Wartungsfunktionen und Protokollierungsoptionen
 * Übersicht heutiger Beiträge und "Schnell antworten" in der Themenansicht
 * RSS Feed der neuesten Beiträge
 * Clickjacking-Schutz
-* Kalenderansicht
+* Kalenderansicht mit planbaren Ereignisse
+* API für Plug-ins zwecks eigene Code-Anpassungen unabhängig von Versionssprüngen
 * ...
 
 ## Tritanium Bulletin Board 2
