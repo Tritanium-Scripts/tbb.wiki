@@ -8,8 +8,19 @@ Here is the complete **changelog** grouped by each major project.
 ```
 **********************************************************
 Tritanium Bulletin Board 1.5+ - Changelog (German version)
-Last changed: 2024-03-17 (Version 1.10.0)
+Last changed: 2024-05-30 (Version 1.10.1)
 **********************************************************
+
+30.05.2024: Version 1.10.1 (offiziell)
+    - Typenfehler korrigiert
+    - Smarty auf Version 4.5.3 aktualisiert
+    - Boterkennung verbessert
+    - Wertefehler korrigiert
+    - Dokumentation aktualisiert
+    - Passwörter mit alten Hash werden beim Login automatisch auf neuen Hash migriert
+    - Mögliche SSL-Zertifikatsprobleme bei cURL behoben
+    - Versionscheck bei GitHub via cURL korrigiert
+    - Ungültige Seitenangabe nicht mehr möglich
 
 17.03.2024: Version 1.10.0 (offiziell)
     - Fehler beim Hinzufügen von leeren speziellen Benutzer- und Gruppenrechten behoben
